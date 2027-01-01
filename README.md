@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/H3M4N1H/H3M4N1H/main/assets/digital-aquarium-smooth.gif" width="100%" alt="H3M4N1H — a curious octopus switches a sunken computer off and on as fish swim by" />
+  <img src="https://raw.githubusercontent.com/H3M4N1H/H3M4N1H/main/assets/digital-aquarium-terminal.gif" width="100%" alt="An octopus powers on a sunken Arch Linux terminal. The whoami command prints H3M4N1H as fish swim past." />
 
   <h3>Cybersecurity enthusiast | CTF player | Developer</h3>
   <p><i>Learning how systems work, finding where they fail, and building things that make them better.</i></p>
