@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/H3M4N1H/H3M4N1H/main/assets/living-terminal.gif" width="100%" alt="H3M4N1H — a pixel robot escapes the terminal, runs across the keyboard and falls into a coffee mug" />
+  <img src="https://raw.githubusercontent.com/H3M4N1H/H3M4N1H/main/assets/living-terminal-v2.gif" width="100%" alt="H3M4N1H — a pixel robot escapes the terminal, runs across the keyboard and falls into a coffee mug" />
 
   <h3>Cybersecurity enthusiast | CTF player | Developer</h3>
   <p><i>Learning how systems work, finding where they fail, and building things that make them better.</i></p>
