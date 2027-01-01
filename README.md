@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/H3M4N1H/H3M4N1H/main/assets/hero.svg" width="100%" alt="H3M4N1H - twilight mountain landscape banner" />
+  <img src="https://raw.githubusercontent.com/H3M4N1H/H3M4N1H/main/assets/night-shift.gif" width="100%" alt="H3M4N1H — a black cat watches a train pass on a rainy night in Chennai" />
 
   <h3>Cybersecurity enthusiast | CTF player | Developer</h3>
   <p><i>Learning how systems work, finding where they fail, and building things that make them better.</i></p>
